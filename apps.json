@@ -36,11 +36,21 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v1/sgv_fitness-android-v1.apk",
-          "size": 327041,
-          "sha256": "b36aa80139b5aaed0fdb7fa47807a4737d673d13d94b1f9f6f12e6bd047d97be",
-          "version": 1,
-          "vname": "12.24"
+          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v2/sgv_fitness-android-v2.apk",
+          "size": 331137,
+          "sha256": "62449d5ef7c6cb7e3bf5c42221889645463ae7cafb830752152876f042b1945b",
+          "version": 2,
+          "vname": "12.24",
+          "vcode": 36,
+          "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v1/sgv_fitness-android-v1.apk",
+              "size": 327041,
+              "sha256": "b36aa80139b5aaed0fdb7fa47807a4737d673d13d94b1f9f6f12e6bd047d97be",
+              "version": 1,
+              "vname": "12.24"
+            }
+          ]
         }
       },
       "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v1/icon-1796223130.png",
@@ -68,7 +78,8 @@
       ],
       "thumbs": [
         "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v1/thumb-1796218770366.jpg"
-      ]
+      ],
+      "pkg": "com.sgvproject.sgvfitness"
     },
     {
       "id": "apk_binder",
