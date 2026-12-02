@@ -204,7 +204,18 @@
       "desc": "convert your html projects to android application",
       "repo": "sgvapp-apkmaker",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v1/apkmaker-android-v1.apk",
+          "size": 1004639,
+          "sha256": "fb6d888afd57e1f236f07daa7dacd3a435b56f74a525f625e5e115888c6c21ad",
+          "version": 1,
+          "vname": "1.0",
+          "vcode": 1,
+          "uploadedAt": 1796238881726
+        }
+      },
+      "pkg": "com.sgvproject.apkmaker"
     }
   ]
 }
