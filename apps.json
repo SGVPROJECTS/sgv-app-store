@@ -196,6 +196,15 @@
         }
       ],
       "pkg": "com.sgv.apkbinder"
+    },
+    {
+      "id": "apkmaker",
+      "name": "apkmaker",
+      "category": "tools",
+      "desc": "convert your html projects to android application",
+      "repo": "sgvapp-apkmaker",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
