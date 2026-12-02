@@ -79,11 +79,20 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/apk_binder-android-v1.apk",
-          "size": 30426196,
-          "sha256": "558133b990b1348f36a277ba24da1bc5eb5743d34131c864473146a8d1d334cd",
-          "version": 1,
-          "vname": "2.4"
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v2/apk_binder-android-v2.apk",
+          "size": 30434388,
+          "sha256": "41088cd84ba2b8ee066681dcbfe60f0d70cbfb2c867868a5d48c9f4c02e41bdc",
+          "version": 2,
+          "vname": "2.5",
+          "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/apk_binder-android-v1.apk",
+              "size": 30426196,
+              "sha256": "558133b990b1348f36a277ba24da1bc5eb5743d34131c864473146a8d1d334cd",
+              "version": 1,
+              "vname": "2.4"
+            }
+          ]
         }
       },
       "icon": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/icon-1796223144.png",
