@@ -215,7 +215,8 @@
           "uploadedAt": 1796238881726
         }
       },
-      "pkg": "com.sgvproject.apkmaker"
+      "pkg": "com.sgvproject.apkmaker",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v1/icon-1796238885.png"
     }
   ]
 }
