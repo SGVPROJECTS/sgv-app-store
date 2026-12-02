@@ -77,7 +77,15 @@
       "desc": "APK BINDER is an Android application designed to simplify APK building and publishing. It allows users to select source packages, bind the required package files, build Android APK files, and publish their applications to SGV STORE.\n\nKey Features: • Source Package Selection • Package Binding • Android APK Building • APK Generation • SGV STORE Publishing • Simple and convenient workflow\n\nBuild your Android applications and publish them through SGV STORE with APK BINDER.\n\nDeveloped by SGV STUDIO – Srikant Graphics and Visuals.",
       "repo": "sgvapp-apk_binder",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/apk_binder-android-v1.apk",
+          "size": 30426196,
+          "sha256": "558133b990b1348f36a277ba24da1bc5eb5743d34131c864473146a8d1d334cd",
+          "version": 1,
+          "vname": "2.4"
+        }
+      }
     }
   ]
 }
