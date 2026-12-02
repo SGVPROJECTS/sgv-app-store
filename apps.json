@@ -26,5 +26,15 @@
       "name": "Utility"
     }
   ],
-  "apps": []
+  "apps": [
+    {
+      "id": "sgv_fitness",
+      "name": "SGV FITNESS",
+      "category": "utility",
+      "desc": "A GPS-Based Step Counter is a fitness app that tracks daily steps, walking distance, calories burned, and goal progress. It features real-time route tracking with 5-second route segments, walking session management, interactive route visualization, session history, and export/share functionality.",
+      "repo": "sgvapp-sgv_fitness",
+      "visible": true,
+      "builds": {}
+    }
+  ]
 }
