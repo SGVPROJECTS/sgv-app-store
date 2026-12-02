@@ -89,6 +89,13 @@
       "icon": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/icon-1796223144.png",
       "thumbs": [
         "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/thumb-1796223156918.jpg"
+      ],
+      "shots": [
+        {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/shot-1796223249330.jpg",
+          "w": 720,
+          "h": 1600
+        }
       ]
     }
   ]
