@@ -86,7 +86,10 @@
           "vname": "2.4"
         }
       },
-      "icon": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/icon-1796223144.png"
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/icon-1796223144.png",
+      "thumbs": [
+        "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/thumb-1796223156918.jpg"
+      ]
     }
   ]
 }
