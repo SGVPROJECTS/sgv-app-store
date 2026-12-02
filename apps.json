@@ -206,14 +206,23 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v2/apkmaker-android-v2.apk",
-          "size": 7021663,
-          "sha256": "1428dd4c6e34b907f2e0d3d42fbebeca9bf072a1a20d1000d5955981e8afc689",
-          "version": 2,
-          "vname": "1.0",
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v3/apkmaker-android-v3.apk",
+          "size": 7025759,
+          "sha256": "dae1b4690aa2e2546288fc2d89b469237ec3534f878e3654f77a7f74066d0460",
+          "version": 3,
+          "vname": "1.1",
           "vcode": 1,
-          "uploadedAt": 1796238954200,
+          "uploadedAt": 1796239040281,
           "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v2/apkmaker-android-v2.apk",
+              "size": 7021663,
+              "sha256": "1428dd4c6e34b907f2e0d3d42fbebeca9bf072a1a20d1000d5955981e8afc689",
+              "version": 2,
+              "vname": "1.0",
+              "vcode": 1,
+              "uploadedAt": 1796238954200
+            },
             {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v1/apkmaker-android-v1.apk",
               "size": 1004639,
