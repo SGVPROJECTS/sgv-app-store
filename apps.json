@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "tools",
+      "name": "Tools"
+    },
+    {
+      "id": "games",
+      "name": "Games"
+    },
+    {
+      "id": "education",
+      "name": "Education"
+    },
+    {
+      "id": "media",
+      "name": "Media"
+    },
+    {
+      "id": "others",
+      "name": "Others"
+    },
+    {
+      "id": "utility",
+      "name": "Utility"
+    }
+  ],
+  "apps": []
+}
