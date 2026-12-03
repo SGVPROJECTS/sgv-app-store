@@ -135,16 +135,6 @@
               "hidden": true
             },
             {
-              "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v6/apk_binder-android-v6.apk",
-              "size": 30438484,
-              "sha256": "10a2958ea43ba4b2fdc03c0f979874122350d5fb0a744ce4b314ed958738f698",
-              "version": 6,
-              "vname": "2.6",
-              "vcode": 16,
-              "uploadedAt": 1796239731012,
-              "hidden": true
-            },
-            {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v5/apk_binder-android-v5.apk",
               "size": 30438484,
               "sha256": "107865dc199682f4fb5d5f5a7891cf53812b9339b66c856eaf517c78c2be8bff",
