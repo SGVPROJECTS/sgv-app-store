@@ -309,6 +309,15 @@
       "thumbs": [
         "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v3/thumb-1796257331458.jpg"
       ]
+    },
+    {
+      "id": "sgv_anim",
+      "name": "SGV ANIM",
+      "category": "media",
+      "desc": "All in one 2d animation studio by SGV STUDIO",
+      "repo": "sgvapp-sgv_anim",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
