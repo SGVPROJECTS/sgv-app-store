@@ -116,14 +116,23 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v10/apk_binder-android-v10.apk",
-          "size": 30835871,
-          "sha256": "01fb74f1f839cbea688a955c0702c92df6df54f9d694376a64928f1cb1a1c1cc",
-          "version": 10,
-          "vname": "2.12",
-          "vcode": 23,
-          "uploadedAt": 1796269668576,
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v11/apk_binder-android-v11.apk",
+          "size": 30844063,
+          "sha256": "fdd34308958ae18ab8de8ea9d10d65cf0aae312551ae02d38776a1d0c69bb1b6",
+          "version": 11,
+          "vname": "2.13",
+          "vcode": 24,
+          "uploadedAt": 1796270250506,
           "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v10/apk_binder-android-v10.apk",
+              "size": 30835871,
+              "sha256": "01fb74f1f839cbea688a955c0702c92df6df54f9d694376a64928f1cb1a1c1cc",
+              "version": 10,
+              "vname": "2.12",
+              "vcode": 23,
+              "uploadedAt": 1796269668576
+            },
             {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v9/apk_binder-android-v9.apk",
               "size": 30831775,
