@@ -102,7 +102,10 @@
           "h": 2400
         }
       ],
-      "pkg": "com.sgvproject.sgvfitness"
+      "pkg": "com.sgvproject.sgvfitness",
+      "thumbs": [
+        "https://github.com/SGVPROJECTS/sgvapp-sgv_fitness/releases/download/v5/thumb-1796271283870.jpg"
+      ]
     },
     {
       "id": "apk_binder",
