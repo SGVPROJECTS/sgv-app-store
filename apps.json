@@ -317,7 +317,18 @@
       "desc": "All in one 2d animation studio by SGV STUDIO",
       "repo": "sgvapp-sgv_anim",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/sgv_anim-android-v1.apk",
+          "size": 12887513,
+          "sha256": "82ff1bd8d33c5a0af5c03782b9ac21f1bdebbc633891d08ee7b7973676ad79b0",
+          "version": 1,
+          "vname": "1.649",
+          "vcode": 649,
+          "uploadedAt": 1796280437631
+        }
+      },
+      "pkg": "com.sgvproject.sgvanim"
     }
   ]
 }
