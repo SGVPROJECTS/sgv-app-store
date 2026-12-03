@@ -196,7 +196,8 @@
               "size": 30426196,
               "sha256": "558133b990b1348f36a277ba24da1bc5eb5743d34131c864473146a8d1d334cd",
               "version": 1,
-              "vname": "2.4"
+              "vname": "2.4",
+              "hidden": true
             }
           ]
         }
