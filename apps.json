@@ -332,6 +332,13 @@
       "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/icon-1796280441.png",
       "thumbs": [
         "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/thumb-1796280752417.jpg"
+      ],
+      "shots": [
+        {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/shot-1796280828738.jpg",
+          "w": 1600,
+          "h": 720
+        }
       ]
     }
   ]
