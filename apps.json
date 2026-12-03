@@ -329,7 +329,10 @@
         }
       },
       "pkg": "com.sgvproject.sgvanim",
-      "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/icon-1796280441.png"
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/icon-1796280441.png",
+      "thumbs": [
+        "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/thumb-1796280752417.jpg"
+      ]
     }
   ]
 }
