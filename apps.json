@@ -188,7 +188,8 @@
               "size": 30434388,
               "sha256": "41088cd84ba2b8ee066681dcbfe60f0d70cbfb2c867868a5d48c9f4c02e41bdc",
               "version": 2,
-              "vname": "2.5"
+              "vname": "2.5",
+              "hidden": true
             },
             {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v1/apk_binder-android-v1.apk",
