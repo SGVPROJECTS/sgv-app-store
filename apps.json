@@ -245,7 +245,14 @@
         }
       },
       "pkg": "com.sgvproject.apkmaker",
-      "icon": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v3/icon-1796239044.png"
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v3/icon-1796239044.png",
+      "shots": [
+        {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-apkmaker/releases/download/v3/shot-1796257260893.jpg",
+          "w": 720,
+          "h": 1600
+        }
+      ]
     }
   ]
 }
