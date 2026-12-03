@@ -150,7 +150,8 @@
               "version": 6,
               "vname": "2.6",
               "vcode": 16,
-              "uploadedAt": 1796239731012
+              "uploadedAt": 1796239731012,
+              "hidden": true
             },
             {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v5/apk_binder-android-v5.apk",
