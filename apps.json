@@ -125,16 +125,6 @@
           "uploadedAt": 1796267330714,
           "history": [
             {
-              "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v7/apk_binder-android-v7.apk",
-              "size": 30831775,
-              "sha256": "76823887ba119cfde36275ef42b81b451dfd0adb02c23d377c46142bf55c82dd",
-              "version": 7,
-              "vname": "2.8",
-              "vcode": 19,
-              "uploadedAt": 1796264299356,
-              "hidden": true
-            },
-            {
               "url": "https://github.com/SGVPROJECTS/sgvapp-apk_binder/releases/download/v5/apk_binder-android-v5.apk",
               "size": 30438484,
               "sha256": "107865dc199682f4fb5d5f5a7891cf53812b9339b66c856eaf517c78c2be8bff",
