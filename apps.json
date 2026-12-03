@@ -208,7 +208,7 @@
     },
     {
       "id": "apkmaker",
-      "name": "apkmaker",
+      "name": "APK Maker",
       "category": "tools",
       "desc": "convert your html projects to android application",
       "repo": "sgvapp-apkmaker",
