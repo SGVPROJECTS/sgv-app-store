@@ -328,7 +328,8 @@
           "uploadedAt": 1796280437631
         }
       },
-      "pkg": "com.sgvproject.sgvanim"
+      "pkg": "com.sgvproject.sgvanim",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_anim/releases/download/v1/icon-1796280441.png"
     }
   ]
 }
