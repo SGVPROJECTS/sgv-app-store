@@ -392,7 +392,18 @@
       "desc": "Learn anything with high level ai visualization.",
       "repo": "sgvapp-study_time",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-study_time/releases/download/v1/study_time-android-v1.apk",
+          "size": 782087,
+          "sha256": "70c718a2897e1cb5b61738cfa1fc84111beeacec3dc100cf9a7a431af1ea1ba6",
+          "version": 1,
+          "vname": "1.98",
+          "vcode": 98,
+          "uploadedAt": 1796504073030
+        }
+      },
+      "pkg": "com.sgv.studytime"
     }
   ]
 }
