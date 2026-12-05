@@ -384,6 +384,15 @@
           "h": 720
         }
       ]
+    },
+    {
+      "id": "study_time",
+      "name": "STUDY TIME",
+      "category": "education",
+      "desc": "Learn anything with high level ai visualization.",
+      "repo": "sgvapp-study_time",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
