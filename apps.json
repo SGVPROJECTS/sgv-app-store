@@ -403,7 +403,8 @@
           "uploadedAt": 1796504073030
         }
       },
-      "pkg": "com.sgv.studytime"
+      "pkg": "com.sgv.studytime",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-study_time/releases/download/v1/icon-1796504076.png"
     }
   ]
 }
