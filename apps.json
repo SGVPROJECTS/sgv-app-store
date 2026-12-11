@@ -467,7 +467,8 @@
           "uploadedAt": 1797020252622
         }
       },
-      "pkg": "com.sgvproject.chattrimmer"
+      "pkg": "com.sgvproject.chattrimmer",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-chattrimmer/releases/download/v1/icon-1797020256.png"
     }
   ]
 }
