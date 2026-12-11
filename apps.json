@@ -435,7 +435,8 @@
           "uploadedAt": 1796952571789
         }
       },
-      "pkg": "com.sgv.mechlab"
+      "pkg": "com.sgv.mechlab",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v1/icon-1796952575.png"
     }
   ]
 }
