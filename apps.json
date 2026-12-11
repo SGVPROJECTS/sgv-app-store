@@ -477,7 +477,18 @@
       "desc": "Animation extractor tool for SGV ANIM human characters.",
       "repo": "sgvapp-anim_extract",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-anim_extract/releases/download/v1/anim_extract-android-v1.apk",
+          "size": 9122295,
+          "sha256": "67e01549dd604105fc19293f0179dc1b2861a5e3cad97dc19f0dc0dd6b7d77b1",
+          "version": 1,
+          "vname": "1.3.2-timelinefix",
+          "vcode": 15,
+          "uploadedAt": 1797020583286
+        }
+      },
+      "pkg": "com.sgvproject.sgvanimextract"
     }
   ]
 }
