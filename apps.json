@@ -416,6 +416,15 @@
       },
       "pkg": "com.sgv.studytime",
       "icon": "https://github.com/SGVPROJECTS/sgvapp-study_time/releases/download/v2/icon-1796548831.png"
+    },
+    {
+      "id": "mechlab",
+      "name": "MechLab",
+      "category": "tools",
+      "desc": "Card Design and Gear Mechanism Simulation Application",
+      "repo": "sgvapp-mechlab",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
