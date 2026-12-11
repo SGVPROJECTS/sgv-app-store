@@ -510,7 +510,14 @@
         }
       },
       "pkg": "com.sgvproject.image2svg",
-      "icon": "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/icon-1797020781.png"
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/icon-1797020781.png",
+      "shots": [
+        {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/shot-1797020942166.jpg",
+          "w": 720,
+          "h": 1600
+        }
+      ]
     }
   ]
 }
