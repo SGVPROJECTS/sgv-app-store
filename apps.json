@@ -448,6 +448,15 @@
       },
       "pkg": "com.sgv.mechlab",
       "icon": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v2/icon-1797019989.png"
+    },
+    {
+      "id": "chattrimmer",
+      "name": "CHAT TIRMMER",
+      "category": "tools",
+      "desc": "A tool who tirm the claude conversation for the next use.",
+      "repo": "sgvapp-chattrimmer",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
