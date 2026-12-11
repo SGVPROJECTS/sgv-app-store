@@ -498,7 +498,18 @@
       "desc": "Image to 2d character maker for SGV ANIM",
       "repo": "sgvapp-image2svg",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/image2svg-android-v1.apk",
+          "size": 102678,
+          "sha256": "11aeb18840e89ad5d5e1a533450578ffa1996505a107585c7eef343b21b74391",
+          "version": 1,
+          "vname": "2.6",
+          "vcode": 9,
+          "uploadedAt": 1797020777851
+        }
+      },
+      "pkg": "com.sgvproject.image2svg"
     }
   ]
 }
