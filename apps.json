@@ -488,7 +488,8 @@
           "uploadedAt": 1797020583286
         }
       },
-      "pkg": "com.sgvproject.sgvanimextract"
+      "pkg": "com.sgvproject.sgvanimextract",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-anim_extract/releases/download/v1/icon-1797020587.png"
     }
   ]
 }
