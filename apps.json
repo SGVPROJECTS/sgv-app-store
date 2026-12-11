@@ -426,13 +426,24 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v1/mechlab-android-v1.apk",
-          "size": 262636,
-          "sha256": "8bb4d1c5c9663213a3381cdc3d775d5d769f4f55efaed8b4c2f048058441040b",
-          "version": 1,
-          "vname": "1.35.0",
-          "vcode": 45,
-          "uploadedAt": 1796952571789
+          "url": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v2/mechlab-android-v2.apk",
+          "size": 850684,
+          "sha256": "93b1e31715f7991e80cc815b576bb8b639f4b1978aaf8099a974a0af961fd5db",
+          "version": 2,
+          "vname": "1.67.1",
+          "vcode": 83,
+          "uploadedAt": 1797019985203,
+          "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v1/mechlab-android-v1.apk",
+              "size": 262636,
+              "sha256": "8bb4d1c5c9663213a3381cdc3d775d5d769f4f55efaed8b4c2f048058441040b",
+              "version": 1,
+              "vname": "1.35.0",
+              "vcode": 45,
+              "uploadedAt": 1796952571789
+            }
+          ]
         }
       },
       "pkg": "com.sgv.mechlab",
