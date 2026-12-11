@@ -456,7 +456,18 @@
       "desc": "A tool who tirm the claude conversation for the next use.",
       "repo": "sgvapp-chattrimmer",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-chattrimmer/releases/download/v1/chattrimmer-android-v1.apk",
+          "size": 53894,
+          "sha256": "271f5c0ac4dce79f02238d825840808f1d3f10d1b99c9856326bd258a5d5c88a",
+          "version": 1,
+          "vname": "1.0",
+          "vcode": 1,
+          "uploadedAt": 1797020252622
+        }
+      },
+      "pkg": "com.sgvproject.chattrimmer"
     }
   ]
 }
