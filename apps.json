@@ -509,7 +509,8 @@
           "uploadedAt": 1797020777851
         }
       },
-      "pkg": "com.sgvproject.image2svg"
+      "pkg": "com.sgvproject.image2svg",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/icon-1797020781.png"
     }
   ]
 }
