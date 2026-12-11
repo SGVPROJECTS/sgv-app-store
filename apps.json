@@ -424,7 +424,18 @@
       "desc": "Card Design and Gear Mechanism Simulation Application",
       "repo": "sgvapp-mechlab",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-mechlab/releases/download/v1/mechlab-android-v1.apk",
+          "size": 262636,
+          "sha256": "8bb4d1c5c9663213a3381cdc3d775d5d769f4f55efaed8b4c2f048058441040b",
+          "version": 1,
+          "vname": "1.35.0",
+          "vcode": 45,
+          "uploadedAt": 1796952571789
+        }
+      },
+      "pkg": "com.sgv.mechlab"
     }
   ]
 }
