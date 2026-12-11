@@ -490,6 +490,15 @@
       },
       "pkg": "com.sgvproject.sgvanimextract",
       "icon": "https://github.com/SGVPROJECTS/sgvapp-anim_extract/releases/download/v1/icon-1797020587.png"
+    },
+    {
+      "id": "image2svg",
+      "name": "Image2SVG",
+      "category": "tools",
+      "desc": "Image to 2d character maker for SGV ANIM",
+      "repo": "sgvapp-image2svg",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
