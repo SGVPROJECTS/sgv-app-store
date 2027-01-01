@@ -559,7 +559,8 @@
           "uploadedAt": 1798818010604
         }
       },
-      "pkg": "com.sgvproject.sgvlauncher"
+      "pkg": "com.sgvproject.sgvlauncher",
+      "icon": "https://github.com/SGVPROJECTS/sgvapp-sgv_launcher/releases/download/v1/icon-1798818015.png"
     }
   ]
 }
