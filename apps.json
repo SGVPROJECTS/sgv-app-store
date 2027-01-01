@@ -548,7 +548,18 @@
       "desc": "Powerful automated featured android launcher is here by SGV STUDIO",
       "repo": "sgvapp-sgv_launcher",
       "visible": true,
-      "builds": {}
+      "builds": {
+        "android": {
+          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_launcher/releases/download/v1/sgv_launcher-android-v1.apk",
+          "size": 733880,
+          "sha256": "ac7777e16d384a7b8d665f53bebb0c83d6c82d916c65097e628e4dbf5a11a668",
+          "version": 1,
+          "vname": "2.38",
+          "vcode": 139,
+          "uploadedAt": 1798818010604
+        }
+      },
+      "pkg": "com.sgvproject.sgvlauncher"
     }
   ]
 }
