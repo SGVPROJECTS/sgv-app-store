@@ -540,6 +540,15 @@
       "thumbs": [
         "https://github.com/SGVPROJECTS/sgvapp-image2svg/releases/download/v1/thumb-1797021075278.jpg"
       ]
+    },
+    {
+      "id": "sgv_launcher",
+      "name": "SGV LAUNCHER",
+      "category": "utility",
+      "desc": "Powerful automated featured android launcher is here by SGV STUDIO",
+      "repo": "sgvapp-sgv_launcher",
+      "visible": true,
+      "builds": {}
     }
   ]
 }
