@@ -550,13 +550,24 @@
       "visible": true,
       "builds": {
         "android": {
-          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_launcher/releases/download/v1/sgv_launcher-android-v1.apk",
-          "size": 733880,
-          "sha256": "ac7777e16d384a7b8d665f53bebb0c83d6c82d916c65097e628e4dbf5a11a668",
-          "version": 1,
-          "vname": "2.38",
-          "vcode": 139,
-          "uploadedAt": 1798818010604
+          "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_launcher/releases/download/v2/sgv_launcher-android-v2.apk",
+          "size": 9754186,
+          "sha256": "40397a59b682deea8a84df26d29fd4d6eda712ba4a2cb3e32535cf21637b8c41",
+          "version": 2,
+          "vname": "3.07",
+          "vcode": 208,
+          "uploadedAt": 1798897412373,
+          "history": [
+            {
+              "url": "https://github.com/SGVPROJECTS/sgvapp-sgv_launcher/releases/download/v1/sgv_launcher-android-v1.apk",
+              "size": 733880,
+              "sha256": "ac7777e16d384a7b8d665f53bebb0c83d6c82d916c65097e628e4dbf5a11a668",
+              "version": 1,
+              "vname": "2.38",
+              "vcode": 139,
+              "uploadedAt": 1798818010604
+            }
+          ]
         }
       },
       "pkg": "com.sgvproject.sgvlauncher",
